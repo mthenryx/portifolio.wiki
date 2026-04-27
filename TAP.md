@@ -82,7 +82,7 @@ O projeto consiste no desenvolvimento de um portfólio web estático e responsiv
 ## 11. Milestones
 - Início do projeto 
 - documentação 
-- Finalização da estrutura do site  
+- Criação da estrutura do site  
 - Implementação das seções principais  
 - Revisão 
 - Publicação do portfólio  
