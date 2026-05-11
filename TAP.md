@@ -8,6 +8,10 @@
 |--------|------|----------|-------|
 | 1.0 | 27/04/2026 | Criação da documentação | Matheus Henry dos Santos |
 
+| Versão | Data | Descrição | Autor |
+|--------|------|----------|-------|
+| 2.0 | 11/05/2026 | Deploy | Matheus Henry dos Santos |
+
 ---
 
 ## 2. Objetivo
